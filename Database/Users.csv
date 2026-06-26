@@ -1,0 +1,4 @@
+user_id,name,email,role,password_hash,student_id,created_at
+teacher-demo,Dr. Meera Sharma,teacher@edusense.edu,Teacher,51fac83478df81e1f21bb68b86d10c92$8dc5e8fcf8ac6bb3a8f3bd38946aaf52eb60b6dd1c9c70ef6d9a56d3465abbde,,2026-06-22T21:10:01
+parent-demo,Rajesh Kumar,parent@edusense.edu,Parent,54b08772bda57632b4858516e08ebf3d$6c95be03015b4ec2cb88452446222bd8a4dfc109bd7d3866e930b55f3c07942f,,2026-06-22T21:10:01
+student-63cbde4cfe,Shishira kant Nayak,shishirakantnayak605@gmail.com,Student,5a85d17c2c2f299c07cac21901dde9bf$3a16d1f5c8cacbfd09e4bb91c68160b534a924dfa5324f9f01b15c5b5bb3167f,2401433133,2026-06-22T21:13:06
